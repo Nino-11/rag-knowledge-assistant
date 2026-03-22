@@ -1,0 +1,9 @@
+RAG stands for Retrieval-Augmented Generation and improves AI answers.
+
+Embeddings convert text into vectors representing meaning.
+
+Chunking splits documents into smaller meaningful sections.
+
+Vector databases like Pinecone store embeddings for fast retrieval.
+
+Prompt engineering helps control model responses.
